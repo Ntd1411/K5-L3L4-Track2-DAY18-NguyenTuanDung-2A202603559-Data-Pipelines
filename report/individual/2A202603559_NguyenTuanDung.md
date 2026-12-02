@@ -4,12 +4,12 @@
 
 ## 1. Thông tin
 
-- Họ và tên:
-- MSSV:
-- Lớp:
-- Repo bài nộp:
-- Commit được nộp:
-- Python, hệ điều hành và phiên bản dependency thực tế:
+- Họ và tên: Nguyễn Tuấn Dũng
+- MSSV: `2A202603559`
+- Lớp: K5 · L3/L4 · Track 2 · Day 18
+- Repo bài nộp: `https://github.com/Ntd1411/K5-L3L4-Track2-DAY18-NguyenTuanDung-2A202603559-Data-Pipelines`
+- Commit được nộp: *(sẽ cập nhật sau khi hoàn tất các đợt commit)*
+- Python, hệ điều hành và phiên bản dependency thực tế: Python `3.14.10`, Linux `7.3.4-1-cachyos`, `pytest 8.4.2` (chạy trong `.venv`)
 
 ## 2. Tóm tắt cách làm
 
